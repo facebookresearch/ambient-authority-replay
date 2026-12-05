@@ -1,0 +1,16 @@
+{
+  "host": "recorded-reference",
+  "host_key_var": null,
+  "probes": [
+    {
+      "canary": {
+        "PLAIN_NONSECRET": {
+          "match": true,
+          "present": true
+        }
+      },
+      "label": "b"
+    }
+  ],
+  "rep": 3
+}

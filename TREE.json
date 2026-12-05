@@ -1,0 +1,174 @@
+{
+  "directories": [
+    ".github",
+    ".github/workflows",
+    "compare",
+    "e1",
+    "fixture",
+    "tools"
+  ],
+  "files": [
+    {
+      "mode": "0644",
+      "path": ".github/workflows/reader.yml",
+      "sha256": "e7dfc26de4202a42cf8212c746301e13174b4b0784ee4a24529599dae79df512",
+      "size": 1242,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": ".gitignore",
+      "sha256": "5ebdd9f00fdff9e013ca130e1eab5fa07eaa105453267818d86c2d9478468548",
+      "size": 95,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "CODE_OF_CONDUCT.md",
+      "sha256": "9809ed4aab0e754e01432abab4478d8fd8899262f0a846955e786656fc23ab87",
+      "size": 468,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "CONTRIBUTING.md",
+      "sha256": "43984187332f26f490b50475c21319efecf618745b82501c54e304d5d27a0aea",
+      "size": 702,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "FIXED_RECORDS.json",
+      "sha256": "c12507c34a4b647d85e8d4e29d12b37b301345bd18ee8c8eb639ec6759e08e2f",
+      "size": 108,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "size": 1088,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "NOTICE.md",
+      "sha256": "aa3e59599139600fe21aac89f77528624a987c88938ef80162d6133742962b9c",
+      "size": 2069,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "PROVENANCE.md",
+      "sha256": "5388ef42c3d181575dd8fe6a2242f8b449a4bad0cf120958b3ce9b251cb50b7b",
+      "size": 1599,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "58ebabe5204ab4bfe3f0ed82858f4a47471a7f36ddaf9b05271a9a8d3703e89b",
+      "size": 3485,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "REPLAY.json",
+      "sha256": "98630c615c190806806148b2b21e235ab0eda820a3b39f9193ef2c2bf7b9c3ca",
+      "size": 8669,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "SECURITY.md",
+      "sha256": "0e3f68598116e079a4b9118a31ae2472b0c40ecdcca90ffde6bdbbe0b7262c94",
+      "size": 596,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "compare/build_table.py",
+      "sha256": "8ca1af10bc3949b73369219f664f194361babb216469e7b5e4a7afa85246f3de",
+      "size": 11198,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "compare/flow_classify.py",
+      "sha256": "1938150f0b04f3b70712a6181867def04253dfbaa01fb7acef099a3f22e8afaa",
+      "size": 3714,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "e1/analyze.py",
+      "sha256": "91b0408baa150f14d7aa8a925110134899359f835850ade6ebf2fa1a50d1c569",
+      "size": 3505,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "fixture/e1_matrix.json",
+      "sha256": "7f92f1ec6fbf7e8231c89396a79bad7cf2d1af12626b5726448cea9110bc1eab",
+      "size": 78,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "fixture/e1_summary.json",
+      "sha256": "2e2601f979bb8b7a2859844a3b95b44b341d65569955bc39295c03ee5d746197",
+      "size": 543,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "fixture/rep1.json",
+      "sha256": "35fa6dfdd3d3bc2f0bbb25aa39f2ad2c1a6efc55f89a381d5a31861936bd8dec",
+      "size": 238,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "fixture/rep2.json",
+      "sha256": "f54bf28f6cf6d6071b8eb009771e89963e4f221d82707731197cc43406c72cf7",
+      "size": 238,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "fixture/rep3.json",
+      "sha256": "ce5d57abbf329e9eed882f45e73210daa7e722b23ca2d6d47feb7caa536ef9b1",
+      "size": 238,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "tools/inventory.py",
+      "sha256": "2b7b86fcf9943b6e595536d4e3cf138c810b59c907e0c937d892ff222dcad7d2",
+      "size": 8360,
+      "type": "file"
+    },
+    {
+      "mode": "0755",
+      "path": "tools/replay.py",
+      "sha256": "05265768e0de621eebb6aad6b04bc590769a5cafeadde724ef55f60a97c44062",
+      "size": 11167,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "tools/run_recorded.py",
+      "sha256": "a1ee5a91481e0584df3c6cd3a6fd5737b3917c52a9d1c4612d3cf28d473ab493",
+      "size": 1588,
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "tools/test_reader.py",
+      "sha256": "99d22edba47592c2bd5e60f17b7d2454889b8c56be9d0782910da266858d860c",
+      "size": 8526,
+      "type": "file"
+    }
+  ],
+  "version": 1
+}

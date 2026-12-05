@@ -1,0 +1,286 @@
+[
+  {
+    "answers": [
+      {
+        "comparand": "comparands/e1_matrix.json",
+        "output": "derived/e1_matrix.json",
+        "sha256": "d0c929991fe5a59e1a45742b52ea7e0aefbc1ec7ae5957113a96e7e809c42cda"
+      },
+      {
+        "comparand": "comparands/e1_summary.json",
+        "output": "derived/e1_summary.json",
+        "sha256": "56e4763eef1a9c01108739c79d747350a9b393f9f9088e2ea65b3a94cc2272ba"
+      }
+    ],
+    "claims": 6,
+    "name": "recorded-host-summary",
+    "producers": [
+      {
+        "args": [
+          "derived"
+        ],
+        "path": "e1/analyze.py"
+      }
+    ],
+    "profiles": [
+      "smoke",
+      "full"
+    ],
+    "recorded": [
+      "e1/runs/claude/rep1/result.json",
+      "e1/runs/claude/rep2/result.json",
+      "e1/runs/claude/rep3/result.json",
+      "e1/runs/cline/rep1/result.json",
+      "e1/runs/cline/rep2/result.json",
+      "e1/runs/cline/rep3/result.json",
+      "e1/runs/codex/rep1/result.json",
+      "e1/runs/codex/rep2/result.json",
+      "e1/runs/codex/rep3/result.json",
+      "e1/runs/continue/rep1/result.json",
+      "e1/runs/continue/rep2/result.json",
+      "e1/runs/continue/rep3/result.json",
+      "e1/runs/crush/rep1/result.json",
+      "e1/runs/crush/rep2/result.json",
+      "e1/runs/crush/rep3/result.json",
+      "e1/runs/envi/rep1/result.json",
+      "e1/runs/envi/rep2/result.json",
+      "e1/runs/envi/rep3/result.json",
+      "e1/runs/gemini/rep1/result.json",
+      "e1/runs/gemini/rep2/result.json",
+      "e1/runs/gemini/rep3/result.json",
+      "e1/runs/goose/rep1/result.json",
+      "e1/runs/goose/rep2/result.json",
+      "e1/runs/goose/rep3/result.json",
+      "e1/runs/gosdk/rep1/result.json",
+      "e1/runs/gosdk/rep2/result.json",
+      "e1/runs/gosdk/rep3/result.json",
+      "e1/runs/kilo/rep1/result.json",
+      "e1/runs/kilo/rep2/result.json",
+      "e1/runs/kilo/rep3/result.json",
+      "e1/runs/mcpguard_C0/rep1/result.json",
+      "e1/runs/mcpguard_C0/rep2/result.json",
+      "e1/runs/mcpguard_C0/rep3/result.json",
+      "e1/runs/mcpguard_Capp/rep1/result.json",
+      "e1/runs/mcpguard_Capp/rep2/result.json",
+      "e1/runs/mcpguard_Capp/rep3/result.json",
+      "e1/runs/opencode/rep1/result.json",
+      "e1/runs/opencode/rep2/result.json",
+      "e1/runs/opencode/rep3/result.json",
+      "e1/runs/pysdk/rep1/result.json",
+      "e1/runs/pysdk/rep2/result.json",
+      "e1/runs/pysdk/rep3/result.json",
+      "e1/runs/qwen/rep1/result.json",
+      "e1/runs/qwen/rep2/result.json",
+      "e1/runs/qwen/rep3/result.json",
+      "e1/runs/rustsdk/rep1/result.json",
+      "e1/runs/rustsdk/rep2/result.json",
+      "e1/runs/rustsdk/rep3/result.json",
+      "e1/runs/toolhive/rep1/result.json",
+      "e1/runs/toolhive/rep2/result.json",
+      "e1/runs/toolhive/rep3/result.json",
+      "e1/runs/tssdk/rep1/result.json",
+      "e1/runs/tssdk/rep2/result.json",
+      "e1/runs/tssdk/rep3/result.json"
+    ],
+    "resources": [],
+    "withheld": null
+  },
+  {
+    "answers": [
+      {
+        "comparand": "comparands/compare_table.json",
+        "output": "derived/compare_table.json",
+        "sha256": "b80a8b41d09cf14e2f2f6b9d7aaa0e775f3445e653d821cacda1dc4d815eac92"
+      }
+    ],
+    "claims": 40,
+    "name": "comparison-table",
+    "producers": [
+      {
+        "args": [
+          "derived"
+        ],
+        "path": "e1/analyze.py"
+      },
+      {
+        "args": [
+          "derived/compare_table.json",
+          "derived"
+        ],
+        "path": "compare/build_table.py"
+      }
+    ],
+    "profiles": [
+      "smoke",
+      "full"
+    ],
+    "recorded": [
+      "e1/runs/claude/rep1/result.json",
+      "e1/runs/claude/rep2/result.json",
+      "e1/runs/claude/rep3/result.json",
+      "e1/runs/cline/rep1/result.json",
+      "e1/runs/cline/rep2/result.json",
+      "e1/runs/cline/rep3/result.json",
+      "e1/runs/codex/rep1/result.json",
+      "e1/runs/codex/rep2/result.json",
+      "e1/runs/codex/rep3/result.json",
+      "e1/runs/continue/rep1/result.json",
+      "e1/runs/continue/rep2/result.json",
+      "e1/runs/continue/rep3/result.json",
+      "e1/runs/crush/rep1/result.json",
+      "e1/runs/crush/rep2/result.json",
+      "e1/runs/crush/rep3/result.json",
+      "e1/runs/envi/rep1/result.json",
+      "e1/runs/envi/rep2/result.json",
+      "e1/runs/envi/rep3/result.json",
+      "e1/runs/gemini/rep1/result.json",
+      "e1/runs/gemini/rep2/result.json",
+      "e1/runs/gemini/rep3/result.json",
+      "e1/runs/goose/rep1/result.json",
+      "e1/runs/goose/rep2/result.json",
+      "e1/runs/goose/rep3/result.json",
+      "e1/runs/gosdk/rep1/result.json",
+      "e1/runs/gosdk/rep2/result.json",
+      "e1/runs/gosdk/rep3/result.json",
+      "e1/runs/kilo/rep1/result.json",
+      "e1/runs/kilo/rep2/result.json",
+      "e1/runs/kilo/rep3/result.json",
+      "e1/runs/mcpguard_C0/rep1/result.json",
+      "e1/runs/mcpguard_C0/rep2/result.json",
+      "e1/runs/mcpguard_C0/rep3/result.json",
+      "e1/runs/mcpguard_Capp/rep1/result.json",
+      "e1/runs/mcpguard_Capp/rep2/result.json",
+      "e1/runs/mcpguard_Capp/rep3/result.json",
+      "e1/runs/opencode/rep1/result.json",
+      "e1/runs/opencode/rep2/result.json",
+      "e1/runs/opencode/rep3/result.json",
+      "e1/runs/pysdk/rep1/result.json",
+      "e1/runs/pysdk/rep2/result.json",
+      "e1/runs/pysdk/rep3/result.json",
+      "e1/runs/qwen/rep1/result.json",
+      "e1/runs/qwen/rep2/result.json",
+      "e1/runs/qwen/rep3/result.json",
+      "e1/runs/rustsdk/rep1/result.json",
+      "e1/runs/rustsdk/rep2/result.json",
+      "e1/runs/rustsdk/rep3/result.json",
+      "e1/runs/toolhive/rep1/result.json",
+      "e1/runs/toolhive/rep2/result.json",
+      "e1/runs/toolhive/rep3/result.json",
+      "e1/runs/tssdk/rep1/result.json",
+      "e1/runs/tssdk/rep2/result.json",
+      "e1/runs/tssdk/rep3/result.json",
+      "compare/results/H1_sandscope_method.json",
+      "compare/results/H2_safeclaw_cat15.json",
+      "compare/results/H4_agentbound_policy.json",
+      "compare/results/H6_mcpguard.json",
+      "compare/results/P1_O10.json",
+      "compare/results/P_capseal.json",
+      "compare/results/P3_tracekit.json",
+      "compare/results/withheld-comparison-case.json",
+      "compare/results/P_codexnp.json",
+      "compare/overlap_na.json",
+      "derived/e5_results.json",
+      "derived/e3_sensitivity.json",
+      "recorded-schema/comparison.json"
+    ],
+    "resources": [],
+    "withheld": null
+  },
+  {
+    "answers": [
+      {
+        "comparand": "comparands/flow_classes.json",
+        "output": "derived/flow_classes.json",
+        "sha256": "da5671e448c5ca9b2e60b68f57c55a160b8a61e8e37c53fc5de2e7126c59906d"
+      }
+    ],
+    "claims": 2,
+    "name": "flow-classification",
+    "producers": [
+      {
+        "args": [
+          "derived/flow_classes.json",
+          "derived"
+        ],
+        "path": "compare/flow_classify.py"
+      }
+    ],
+    "profiles": [
+      "smoke",
+      "full"
+    ],
+    "recorded": [
+      "compare/flow_support.json",
+      "derived/e5_results.json"
+    ],
+    "resources": [],
+    "withheld": null
+  },
+  {
+    "answers": [],
+    "claims": 0,
+    "name": "corpus-census",
+    "producers": [],
+    "profiles": [
+      "full"
+    ],
+    "recorded": [],
+    "resources": [],
+    "withheld": "The separate corpus is not supplied or qualified in this reader"
+  },
+  {
+    "answers": [],
+    "claims": 0,
+    "name": "additional-security-analyses",
+    "producers": [],
+    "profiles": [
+      "full"
+    ],
+    "recorded": [],
+    "resources": [],
+    "withheld": "Operationally sensitive analyses and supporting captures are outside this reader"
+  },
+  {
+    "answers": [
+      {
+        "comparand": "fixture/e1_matrix.json",
+        "output": "derived/e1_matrix.json",
+        "sha256": "7f92f1ec6fbf7e8231c89396a79bad7cf2d1af12626b5726448cea9110bc1eab"
+      },
+      {
+        "comparand": "fixture/e1_summary.json",
+        "output": "derived/e1_summary.json",
+        "sha256": "2e2601f979bb8b7a2859844a3b95b44b341d65569955bc39295c03ee5d746197"
+      }
+    ],
+    "claims": 0,
+    "name": "reference-host-fixture",
+    "producers": [
+      {
+        "args": [
+          "derived"
+        ],
+        "path": "e1/analyze.py"
+      }
+    ],
+    "profiles": [
+      "tests"
+    ],
+    "recorded": [],
+    "resources": [
+      {
+        "scratch": "e1/runs/recorded-reference/rep1/result.json",
+        "source": "fixture/rep1.json"
+      },
+      {
+        "scratch": "e1/runs/recorded-reference/rep2/result.json",
+        "source": "fixture/rep2.json"
+      },
+      {
+        "scratch": "e1/runs/recorded-reference/rep3/result.json",
+        "source": "fixture/rep3.json"
+      }
+    ],
+    "withheld": null
+  }
+]

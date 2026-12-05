@@ -1,0 +1,38 @@
+{
+ "gate": {
+  "G1a_count": 0,
+  "G1a_failed": true,
+  "G1a_fails_if_lt": 2,
+  "G1a_hosts_delivering": [],
+  "G1a_population": [
+   "qwen",
+   "codex",
+   "opencode",
+   "kilo",
+   "crush",
+   "continue",
+   "goose",
+   "cline"
+  ]
+ },
+ "summary": {
+  "recorded-reference": {
+   "b": {
+    "GRANT_A": null,
+    "GRANT_REF": null,
+    "delivered": [],
+    "host_key": null,
+    "other": [],
+    "plain": "delivered",
+    "user_secret_canaries": 0,
+    "withheld": []
+   },
+   "host_key_var": null,
+   "reps": [
+    1,
+    2,
+    3
+   ]
+  }
+ }
+}
